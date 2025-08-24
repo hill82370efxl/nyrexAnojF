@@ -1,0 +1,17 @@
+```python
+import random
+
+animals = ['dog', 'cat', 'rabbit', 'hamster', 'turtle']
+random_animal = random.choice(animals)
+
+if random_animal == 'dog':
+    print("Woof woof!")
+elif random_animal == 'cat':
+    print("Meow meow!")
+elif random_animal == 'rabbit':
+    print("Hop hop!")
+elif random_animal == 'hamster':
+    print("Squeak squeak!")
+else:
+    print("Munch munch!")
+```
